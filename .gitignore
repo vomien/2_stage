@@ -1,0 +1,4 @@
+/.venv
+*.pt
+/dataset
+/__pycache__
