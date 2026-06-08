@@ -34,7 +34,7 @@ def evaluate_on_test_set():
     print("="*50)
     
     # Box metrics
-    print(f"Số lượng ảnh đã test:   {metrics.box.nc}")
+    print(f"Số lượng nhãn đã test:   {metrics.box.nc}")
     print(f"Độ chính xác (Precision): {metrics.box.map50:.4f}")
     print(f"mAP@50 (Chỉ số tổng hợp): {metrics.box.map50:.4f}")
     print(f"mAP@50-95 (Chỉ số khắt khe): {metrics.box.map:.4f}")

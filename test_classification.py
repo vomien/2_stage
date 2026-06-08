@@ -13,7 +13,7 @@ def evaluate_classification_on_test_set():
     #1. Cau hinh duong dan va tham so
     test_dir = os.path.join(config.project_root, "dataset", "classification_aug_species", "test")
 
-    weights_path = os.path.join(config.project_root, "runs", "classification", "best_resnet18_classification_20260412_172427.pth")
+    weights_path = os.path.join(config.project_root, "runs", "classification", "best_resnet18_classification_20260418_130457.pth")
 
     if not os.path.exists(weights_path):
         print(f"Lỗi: Không tìm thấy file trọng số tại {weights_path}")

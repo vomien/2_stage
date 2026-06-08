@@ -14,7 +14,6 @@ def main():
         epochs = config.epochs,
         imgsz = config.imgsz,
         batch = config.batch_size,
-        single_cls = True,
         name = f'{config.model_name}_parasite_stage1',
         project = os.path.join(config.project_root, "runs"),
         patience = 15,
